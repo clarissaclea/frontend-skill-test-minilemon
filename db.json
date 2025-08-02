@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Bayam Segar",
+      "price": "Rp5.000",
+      "image": "https://source.unsplash.com/200x200/?spinach"
+    },
+    {
+      "id": 2,
+      "name": "Tomat Merah",
+      "price": "Rp8.000",
+      "image": "https://source.unsplash.com/200x200/?tomato"
+    },
+    {
+      "id": 3,
+      "name": "Wortel Organik",
+      "price": "Rp10.000",
+      "image": "https://source.unsplash.com/200x200/?carrot"
+    }
+  ]
+}
