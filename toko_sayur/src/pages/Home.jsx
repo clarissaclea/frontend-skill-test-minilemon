@@ -5,7 +5,7 @@ const Home = () => {
     <section
       className="relative min-h-screen bg-cover bg-center text-[#FBFBFB]"
       style={{
-        backgroundImage: "url('/assets/sayurall.jpg')", // ← ini sekarang benar
+        backgroundImage: "url('/assets/sayurall.jpg')", // ← pastikan file ini ada di folder public/assets
       }}
     >
       {/* Overlay transparan */}
@@ -16,15 +16,9 @@ const Home = () => {
         <h1 className="text-4xl font-bold mb-4 drop-shadow-md">
           Selamat Datang di Toko Sayur
         </h1>
-        <p className="text-lg mb-6 drop-shadow-md">
+        <p className="text-lg drop-shadow-md">
           Kami menyediakan berbagai jenis sayuran segar setiap hari langsung dari petani lokal.
         </p>
-        <a
-          href="/products"
-          className="inline-block px-6 py-3 bg-[#93A267] text-white rounded-xl shadow-md hover:bg-[#CADBB7] transition"
-        >
-          Lihat Produk
-        </a>
       </div>
     </section>
   );
